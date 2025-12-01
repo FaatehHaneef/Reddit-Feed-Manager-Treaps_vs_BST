@@ -1,0 +1,22 @@
+g++ -std=c++17 -o test_validation.exe test_validation.cpp && ./test_validation.exe
+
+g++ -std=c++17 -Wall -O2 main.cpp -o main.exe && .\main.exe
+
+directly run for a dataste sirze and get metrics->
+g++ -std=c++17 -Wall -O2 main.cpp -o main.exe 2>&1; echo "C:\Users\sfate\Downloads\RC_2019-04.zst`n10000000`n8" | .\main.exe 2>&1 
+
+Dataset ->
+C:\Users\sfate\Downloads\RC_2019-04.zst
+
+python validate_structures.py
+
+direct validity test
+
+-> echo "C:\Users\sfate\Downloads\RC_2019-04.zst`n5000000`n8" | .\main.exe 2>&1 | Select-String -Pattern "Max Score|MATCH|MISMATCH"
+python create_visualizations.py
+
+-> to load metrics from csv
+python "Other graphs\create_visualizations.py" 2>&1 | Select-String "Loaded|Generated|Saved"
+
+-> to geenrate metrics graphs
+python "Other graphs\create_visualizations.py" 2>&1 | Select-String "Loaded|Generated|Saved"

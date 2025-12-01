@@ -1,0 +1,7 @@
+{
+  "treapHeight": 23,
+  "bstHeight": 82,
+  "treapNodeCount": 1000,
+  "bstNodeCount": 1000,
+  "treapRotations": 1660
+}
